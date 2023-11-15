@@ -176,6 +176,26 @@ Available (sub)domains:
 Available paths:
 1. /@NICK/video/VIDEO_ID
 
+## Rumble
+
+Status: [✅] Working
+
+Available (sub)domains:
+1. [rumble.com](https://rumble.com)
+
+Available paths:
+1. *
+
+## EPorner
+
+Status: [✅] Working
+
+Available (sub)domains:
+1. [www.eporner.com](https://www.eporner.com)
+
+Available paths:
+1. /video-XXXXXXXXX/isdfsd-dfjsdfjsdf-dsfsdf-dsfsda-dsad-ddsd
+
 ## Alternative TikTok Frontends
 
 ### ProxyTok
