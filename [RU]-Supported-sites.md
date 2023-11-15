@@ -176,6 +176,26 @@
 Доступные пути:
 1. /@НИК/video/АЙДИ_ВИДЕО
 
+## Rumble
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [rumble.com](https://rumble.com)
+
+Доступные пути:
+1. *
+
+## EPorner
+
+Статус: [✅] Работает
+
+Доступные (под)домены:
+1. [www.eporner.com](https://www.eporner.com)
+
+Доступные пути:
+1. /video-XXXXXXXXX/isdfsd-dfjsdfjsdf-dsfsdf-dsfsda-dsad-ddsd
+
 ## Alternative TikTok Frontends
 
 ### ProxyTok
